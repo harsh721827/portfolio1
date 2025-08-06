@@ -1,0 +1,52 @@
+HARSHAL PATIL
+Computer Engineering Student & Data Analytics Intern
+
+Contact Information:
+• Email: harshalpatil6188@gmail.com
+• Phone: +91 8459434185
+• GitHub: github.com/harsh721827
+• LinkedIn: https://www.linkedin.com/in/harshal-patil-a908591b4/
+
+EDUCATION
+• SVKM Institute of Technology (July 2024)
+  BTech in Computer Engineering
+  Current CGPA: 7.76
+
+• PMVM Jr College (June 2020)
+  HSC - Percentage: 74%
+
+• PMVM School (June 2018)
+  SSC - Percentage: 87.40%
+
+TECHNICAL SKILLS
+Languages: Python, MySQL, JavaScript, React.js, HTML/CSS, Django, MongoDB
+Tools: Power BI, Git/GitHub, Tableau, VS Code, StackBlitz, AWS
+
+PROJECTS
+1. Weather Prediction System using IoT and ML
+   • Real-time Data Collection using IoT sensors
+   • Machine Learning Integration for forecasting accuracy
+   • Cloud Processing for enhanced remote-area forecasting
+
+2. Vidyarthi Portal – Attendance Management System
+   • Attendance Monitoring for students and faculty
+   • Technology Stack: JavaScript, MySQL, Bootstrap
+   • Admin Dashboard for attendance trends and reports
+
+3. Django CRM App - MySQL Database Integration
+   • Web Application using Django and MySQL
+   • Security Features: Authentication, role-based access control
+   • CRUD operations for customer data
+
+EXPERIENCE
+Rob Waves (Nov 2024 – Feb 2025)
+Data Analytics Internship
+• Data Visualization using Power BI and Tableau
+• ETL and MySQL experience with Workbench
+• Analytical Tools: Jira, Pandas, Python libraries
+
+CERTIFICATIONS
+• Certified in Python Programming Language (Spoken Tutorial)
+• Data Analytics with Power BI
+• MySQL Database Management
+• React.js Development
