@@ -4,7 +4,7 @@ A modern, responsive portfolio website built with React, Vite, and Tailwind CSS.
 
 ## 👨‍💻 About
 
-This portfolio belongs to **Harshal Patil**, a Computer Engineering student from SVKM Institute of Technology with a passion for web development, data analytics, and machine learning. Currently working as a Data Analytics Intern at Rob Waves.
+This portfolio belongs to **Harshal Patil**, a Computer Engineering graduate from SVKM Institute of Technology with a passion for web development, data analytics, and machine learning.
 
 ## 🚀 Features
 
