@@ -103,7 +103,7 @@ const Home = () => {
                 <Linkedin size={24} />
               </a>
               <a 
-                href="mailto:john@example.com" 
+                href="mailto:harshalpatil6188@gmail.com" 
                 className="w-12 h-12 bg-gray-100 dark:bg-dark-800 border border-gray-200 dark:border-dark-700 rounded-full flex items-center justify-center text-gray-600 dark:text-gray-400 hover:bg-primary-600 hover:text-white hover:border-primary-600 transition-all duration-300 hover:-translate-y-1"
                 aria-label="Email"
               >
