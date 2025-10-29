@@ -25,7 +25,11 @@ const Resume = () => {
       location: "Mumbai, India",
       period: "2020 - 2024",
       gpa: "7.76 CGPA",
-      details: "Focused on software engineering, data structures, algorithms, and web development technologies."
+      details: [
+        "Specialised in software engineering, full-stack development, and data analytics",
+        "Completed major projects in IoT-powered weather prediction and attendance automation",
+        "Active participant in hackathons and technical workshops"
+      ]
     },
     {
       degree: "Higher Secondary Certificate (HSC)",
@@ -33,7 +37,10 @@ const Resume = () => {
       location: "Mumbai, India",
       period: "2018 - 2020",
       gpa: "74%",
-      details: "Science stream with Mathematics, Physics, and Chemistry."
+      details: [
+        "Science stream with Mathematics, Physics, and Chemistry as core subjects",
+        "Built a strong analytical base that supports engineering coursework"
+      ]
     },
     {
       degree: "Secondary School Certificate (SSC)",
@@ -41,7 +48,10 @@ const Resume = () => {
       location: "Mumbai, India",
       period: "2016 - 2018",
       gpa: "87.40%",
-      details: "Foundation in mathematics, science, and analytical thinking."
+      details: [
+        "Graduated with distinction with focus on mathematics and science",
+        "Led school-level science projects and tech initiatives"
+      ]
     }
   ]
 
@@ -74,8 +84,8 @@ const Resume = () => {
 
   const downloadResume = () => {
     const link = document.createElement('a')
-    link.href = '/Harshal_Patil_Resume.txt'
-    link.download = 'Harshal_Patil_Resume.txt'
+    link.href = '/Harshal_Patil_Resume.pdf'
+    link.download = 'Harshal_Patil_Resume.pdf'
     document.body.appendChild(link)
     link.click()
     document.body.removeChild(link)
@@ -225,10 +235,10 @@ const Resume = () => {
                         </div>
                       </div>
                       <ul className="space-y-1">
-                        {edu.highlights.map((highlight, i) => (
+                        {edu.details.map((detail, i) => (
                           <li key={i} className="flex items-start gap-2 text-sm text-gray-600 dark:text-gray-300">
                             <span className="text-green-500 mt-0.5">•</span>
-                            {highlight}
+                            {detail}
                           </li>
                         ))}
                       </ul>
@@ -275,12 +285,12 @@ const Resume = () => {
               <div className="bg-white dark:bg-gray-800 p-6 rounded-xl shadow-lg border border-gray-200 dark:border-gray-700">
                 <h3 className="text-xl font-bold text-gray-900 dark:text-white mb-4">Key Skills</h3>
                 <div className="flex flex-wrap gap-2">
-                  <span className="px-3 py-1 bg-gradient-to-r from-blue-500 to-purple-600 text-white text-sm rounded-full">React</span>
-                  <span className="px-3 py-1 bg-gradient-to-r from-green-500 to-blue-600 text-white text-sm rounded-full">Node.js</span>
-                  <span className="px-3 py-1 bg-gradient-to-r from-purple-500 to-pink-600 text-white text-sm rounded-full">TypeScript</span>
-                  <span className="px-3 py-1 bg-gradient-to-r from-yellow-500 to-orange-600 text-white text-sm rounded-full">AWS</span>
-                  <span className="px-3 py-1 bg-gradient-to-r from-indigo-500 to-purple-600 text-white text-sm rounded-full">MongoDB</span>
-                  <span className="px-3 py-1 bg-gradient-to-r from-blue-500 to-cyan-600 text-white text-sm rounded-full">Docker</span>
+                  <span className="px-3 py-1 bg-gradient-to-r from-blue-500 to-purple-600 text-white text-sm rounded-full">React.js</span>
+                  <span className="px-3 py-1 bg-gradient-to-r from-green-500 to-blue-600 text-white text-sm rounded-full">Python</span>
+                  <span className="px-3 py-1 bg-gradient-to-r from-purple-500 to-pink-600 text-white text-sm rounded-full">Django</span>
+                  <span className="px-3 py-1 bg-gradient-to-r from-yellow-500 to-orange-600 text-white text-sm rounded-full">Power BI</span>
+                  <span className="px-3 py-1 bg-gradient-to-r from-indigo-500 to-purple-600 text-white text-sm rounded-full">MySQL</span>
+                  <span className="px-3 py-1 bg-gradient-to-r from-blue-500 to-cyan-600 text-white text-sm rounded-full">Tailwind CSS</span>
                 </div>
               </div>
 
@@ -289,15 +299,15 @@ const Resume = () => {
                 <div className="space-y-3">
                   <div className="flex justify-between items-center">
                     <span className="text-gray-700 dark:text-gray-300">English</span>
-                    <span className="px-2 py-1 bg-green-100 dark:bg-green-900 text-green-800 dark:text-green-200 text-xs rounded">Native</span>
+                    <span className="px-2 py-1 bg-green-100 dark:bg-green-900 text-green-800 dark:text-green-200 text-xs rounded">Professional</span>
                   </div>
                   <div className="flex justify-between items-center">
-                    <span className="text-gray-700 dark:text-gray-300">Spanish</span>
-                    <span className="px-2 py-1 bg-blue-100 dark:bg-blue-900 text-blue-800 dark:text-blue-200 text-xs rounded">Conversational</span>
+                    <span className="text-gray-700 dark:text-gray-300">Marathi</span>
+                    <span className="px-2 py-1 bg-blue-100 dark:bg-blue-900 text-blue-800 dark:text-blue-200 text-xs rounded">Native</span>
                   </div>
                   <div className="flex justify-between items-center">
-                    <span className="text-gray-700 dark:text-gray-300">French</span>
-                    <span className="px-2 py-1 bg-yellow-100 dark:bg-yellow-900 text-yellow-800 dark:text-yellow-200 text-xs rounded">Basic</span>
+                    <span className="text-gray-700 dark:text-gray-300">Hindi</span>
+                    <span className="px-2 py-1 bg-yellow-100 dark:bg-yellow-900 text-yellow-800 dark:text-yellow-200 text-xs rounded">Fluent</span>
                   </div>
                 </div>
               </div>

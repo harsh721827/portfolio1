@@ -7,6 +7,7 @@ import Skills from './pages/Skills'
 import Projects from './pages/Projects'
 import Resume from './pages/Resume'
 import Contact from './pages/Contact'
+import Counter from './pages/counter'
 import './App.css'
 
 function App() {
@@ -24,6 +25,7 @@ function App() {
             <Route path="/contact" element={<Contact />} />
           </Routes>
         </AnimatePresence>
+        {/* <Counter /> */}
       </div>
     </Router>
   )
